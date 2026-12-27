@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍔 Welcome to Foodie World 🍕</h1>
+    <p>Choose your favorite food and enjoy delicious meals!</p>
+</header>
+
+<main>
+
+    <h2>Our Popular Foods</h2>
+
+    <div class="foods">
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+            <h3>Burger</h3>
+            <p>Juicy burgers with fresh ingredients.</p>
+            <h4>$10</h4>
+            <button onclick="chooseFood('Burger')">Choose Food</button>
+
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500">
+            <h3>Pizza</h3>
+            <p>Hot and cheesy Italian pizza.</p>
+            <h4>$15</h4>
+            <button onclick="chooseFood('Pizza')">Choose Food</button>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=500">
+            <h3>Sushi</h3>
+            <p>Fresh and tasty Japanese sushi.</p>
+            <h4>$18</h4>
+            <button onclick="chooseFood('Sushi')">Choose Food</button>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=500">
+            <h3>Dessert</h3>
+            <p>Sweet treats for everyone.</p>
+            <h4>$8</h4>
+            <button onclick="chooseFood('Dessert')">Choose Food</button>
+        </div>
+
+      <div class="food">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMGYuj5sNXY4Knn80247RKhOgL1V5-L1U8m0eAz3k2Jw&s=10">
+        <h3> Soda</h3>
+        <p> Delicous soda</p>
+        <h4> $2</h4>
+        <button onclick="chooseFood('Soda')">Choose food</button>
+        <br>
+      </div>
+
+    </div>
+
+    <div class="order">
+
+        <h2>🛒 Place Your Order</h2>
+
+        <label>Your Name</label>
+        <input type="text" id="customerName" placeholder="Enter your name">
+
+        <label>Selected Food</label>
+        <input type="text" id="foodName" placeholder="Choose food above">
+
+        <label>Meal Type</label>
+        <select id="mealType">
+            <option value="">Choose meal type</option>
+            <option>Breakfast</option>
+            <option>Lunch</option>
+            <option>Dinner</option>
+            <option>Snack</option>
+        
+        </select>
+
+        <label>Quantity</label>
+        <input type="number" id="quantity" min="1" placeholder="Enter quantity">
+
+      <label>Packaging</label>
+      <select id="packaging">
+        <option value=""> Choose packaging (Soda only)</option>
+        <option>a Can cup</option>
+        <option>a Foam cup</option>
+        <option> a Plastic cup</option>
+        <option>No drink</option>
+      </select>
+
+        <button onclick="placeOrder()">Place My Order</button>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Foodie World | Good Food, Good Mood! ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

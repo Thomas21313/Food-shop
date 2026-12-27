@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: monospace;
+  background: #fff0e6;
+  text-align: center;
+}
+
+header {
+  background: #b91c1c;
+  color: white;
+  padding: 25px;
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.foods {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.food {
+  flex: 1;
+  min-width: 220px;
+  max-width: 250px;
+  background: white;
+  margin: 12px;
+  border-radius: 15px;
+  overflow: hidden;
+  padding-bottom: 15px;
+  box-shadow: 0 4px 12px #ccc;
+}
+
+.food img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.food h3 {
+  color: #b91c1c;
+}
+
+.food h4 {
+  color: #15803d;
+}
+
+button {
+  padding: 11px 16px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #dc2626;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #991b1b;
+}
+
+.order {
+  background: white;
+  padding: 25px;
+  margin: 30px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px #ccc;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+}
+
+input, select {
+  padding: 11px;
+  margin-top: 7px;
+  width: 80%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#result {
+  color: #15803d;
+}
+
+footer {
+  background: #991b1b;
+  color: white;
+  padding: 15px;
+}
